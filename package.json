@@ -1,0 +1,15 @@
+{
+  "name": "read-excel-xlsx",
+  "version": "1.0.0",
+  "description": "",
+  "main": "readExcel.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Luis Quintero",
+  "license": "ISC",
+  "dependencies": {
+    "path": "^0.12.7",
+    "xlsx": "^0.18.5"
+  }
+}
