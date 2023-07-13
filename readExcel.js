@@ -2,7 +2,7 @@ const XLSX = require('xlsx');//read xlsx
 const path = require("path");//get directories
 
 // Step 1: Load the Excel file
-const filePath = path.resolve(__dirname, "zones.xlsx");
+const filePath = path.resolve(__dirname, "zones.xlsx");//Get local directory path
 const workbook = XLSX.readFile(filePath);
 
 // Step 2: Select the desired sheet
